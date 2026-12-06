@@ -1,0 +1,111 @@
+2026-12-06 18:59:06 | INFO     | __main__ | <module>:51 | Part 3 ML logging initialized.
+2026-12-06 18:59:06 | INFO     | __main__ | load_ml_dataset:56 | Loading ML-ready dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 18:59:06 | WARNING  | __main__ | load_ml_dataset:79 | Detected 48126 missing cell values across 33 columns in 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 18:59:06 | INFO     | __main__ | load_ml_dataset:86 | Successfully loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 19:01:13 | INFO     | Machine Learning | <module>:58 | Machine Learning logger initialized.
+2026-12-06 19:01:13 | INFO     | Machine Learning | load_ml_dataset:63 | Loading ML-ready dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 19:01:13 | WARNING  | Machine Learning | load_ml_dataset:86 | Detected 48126 missing cell values across 33 columns in 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 19:01:13 | INFO     | Machine Learning | load_ml_dataset:93 | Successfully loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 19:09:41 | INFO     | Machine Learning | <module>:20 | Computed traffic_volume quartiles -> Q1 (25%): 1192.50, Q2 (50%): 3379.00, Q3 (75%): 4933.00
+2026-12-06 19:09:41 | INFO     | Machine Learning | <module>:44 | Created 'congestion_category' distribution: {'High': 12054, 'Medium': 12049, 'Low': 12047, 'Severe': 12037}
+2026-12-06 19:11:55 | WARNING  | Machine Learning | <module>:23 | SEVERE_WEATHER was not defined; defaulted to ['Rain', 'Snow', 'Squall', 'Thunderstorm', 'Tornado'].
+2026-12-06 19:11:55 | WARNING  | Machine Learning | <module>:42 | Column 'is_low_visibility' was not in 'df'; derived it automatically (8241 low-visibility rows).
+2026-12-06 19:11:55 | INFO     | Machine Learning | <module>:57 | Created 'high_risk' proxy label -> high_congestion=24091, risky_weather=17825, distribution={0: 39834, 1: 8353}
+2026-12-06 19:16:50 | INFO     | Machine Learning | <module>:52 | Constructed 'high_risk' target -> positive rate: 17.33% (8353 / 48187 rows).
+2026-12-06 19:16:50 | INFO     | Machine Learning | <module>:104 | Prepared shared feature set (18 features) -> Train rows: 38549, Test rows: 9638.
+2026-12-06 19:17:56 | INFO     | Machine Learning | <module>:19 | Training RandomForestClassifier for proxy accident-risk ('high_risk').
+2026-12-06 19:17:56 | INFO     | Machine Learning | <module>:29 | Classification evaluation complete -> ROC-AUC: 0.9978 | F1: 0.9503 | Accuracy: 0.9826
+2026-12-06 19:20:24 | INFO     | Machine Learning | <module>:19 | Training HistGradientBoostingRegressor for hourly 'traffic_volume'.
+2026-12-06 19:20:25 | INFO     | Machine Learning | <module>:28 | Regression evaluation complete -> MAE: 259.41 | RMSE: 455.39 | R2: 0.9474
+2026-12-06 19:21:36 | INFO     | Machine Learning | <module>:19 | Training HistGradientBoostingRegressor for hourly 'traffic_volume'.
+2026-12-06 19:21:37 | INFO     | Machine Learning | <module>:28 | Regression evaluation complete -> MAE: 259.41 | RMSE: 455.39 | R2: 0.9474
+2026-12-06 19:21:47 | INFO     | Machine Learning | <module>:19 | Training RandomForestClassifier for proxy accident-risk ('high_risk').
+2026-12-06 19:21:48 | INFO     | Machine Learning | <module>:29 | Classification evaluation complete -> ROC-AUC: 0.9978 | F1: 0.9503 | Accuracy: 0.9826
+2026-12-06 19:21:50 | INFO     | Machine Learning | <module>:19 | Training HistGradientBoostingRegressor for hourly 'traffic_volume'.
+2026-12-06 19:21:50 | INFO     | Machine Learning | <module>:28 | Regression evaluation complete -> MAE: 259.41 | RMSE: 455.39 | R2: 0.9474
+2026-12-06 19:22:01 | INFO     | Machine Learning | <module>:22 | Top 5 classifier features: ['Weather_Main_Freq', 'Hour_Cos', 'Hour', 'Weather_Desc_Freq', 'is_low_visibility'] | Top 5 regressor features: ['Hour_Cos', 'Hour', 'DayOfWeek_Sin', 'Day_Of_Week', 'Hour_Sin']
+2026-12-06 19:35:39 | INFO     | Machine Learning | <module>:58 | Machine Learning logger initialized.
+2026-12-06 19:35:39 | INFO     | Machine Learning | load_ml_dataset:63 | Loading ML-ready dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 19:35:39 | WARNING  | Machine Learning | load_ml_dataset:86 | Detected 48126 missing cell values across 33 columns in 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 19:35:39 | INFO     | Machine Learning | load_ml_dataset:93 | Successfully loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 19:35:43 | INFO     | Machine Learning | <module>:20 | Computed traffic_volume quartiles -> Q1 (25%): 1192.50, Q2 (50%): 3379.00, Q3 (75%): 4933.00
+2026-12-06 19:35:43 | INFO     | Machine Learning | <module>:44 | Created 'congestion_category' distribution: {'High': 12054, 'Medium': 12049, 'Low': 12047, 'Severe': 12037}
+2026-12-06 19:35:46 | WARNING  | Machine Learning | <module>:23 | SEVERE_WEATHER was not defined; defaulted to ['Rain', 'Snow', 'Squall', 'Thunderstorm', 'Tornado'].
+2026-12-06 19:35:47 | WARNING  | Machine Learning | <module>:42 | Column 'is_low_visibility' was not in 'df'; derived it automatically (8241 low-visibility rows).
+2026-12-06 19:35:47 | INFO     | Machine Learning | <module>:57 | Created 'high_risk' proxy label -> high_congestion=24091, risky_weather=17825, distribution={0: 39834, 1: 8353}
+2026-12-06 19:36:03 | INFO     | Machine Learning | <module>:52 | Constructed 'high_risk' target -> positive rate: 17.33% (8353 / 48187 rows).
+2026-12-06 19:36:03 | INFO     | Machine Learning | <module>:104 | Prepared shared feature set (18 features) -> Train rows: 38549, Test rows: 9638.
+2026-12-06 19:36:06 | INFO     | Machine Learning | <module>:19 | Training RandomForestClassifier for proxy accident-risk ('high_risk').
+2026-12-06 19:36:06 | INFO     | Machine Learning | <module>:29 | Classification evaluation complete -> ROC-AUC: 0.9978 | F1: 0.9503 | Accuracy: 0.9826
+2026-12-06 19:36:06 | INFO     | Machine Learning | <module>:19 | Training HistGradientBoostingRegressor for hourly 'traffic_volume'.
+2026-12-06 19:36:07 | INFO     | Machine Learning | <module>:28 | Regression evaluation complete -> MAE: 259.41 | RMSE: 455.39 | R2: 0.9474
+2026-12-06 19:36:10 | INFO     | Machine Learning | <module>:22 | Top 5 classifier features: ['Weather_Main_Freq', 'Hour_Cos', 'Hour', 'Weather_Desc_Freq', 'is_low_visibility'] | Top 5 regressor features: ['Hour_Cos', 'Hour', 'DayOfWeek_Sin', 'Day_Of_Week', 'Hour_Sin']
+2026-12-06 19:43:52 | INFO     | Machine Learning | <module>:19 | Training baseline classification model: LogisticRegression.
+2026-12-06 19:43:52 | INFO     | Machine Learning | <module>:28 | Reusing trained RandomForestClassifier (`clf_model`) as tree ensemble classifier.
+2026-12-06 19:43:52 | INFO     | Machine Learning | <module>:43 | Completed training and test predictions for both classification algorithms.
+2026-12-06 19:44:19 | INFO     | Machine Learning | <module>:35 | Classification comparison -> Baseline F1=0.7797 (AUC=0.9684) vs. Ensemble F1=0.9503 (AUC=0.9978).
+2026-12-06 19:44:50 | INFO     | Machine Learning | <module>:19 | Training baseline regression model: LinearRegression.
+2026-12-06 19:44:50 | INFO     | Machine Learning | <module>:27 | Reusing trained HistGradientBoostingRegressor (`reg_model`) as tree ensemble regressor.
+2026-12-06 19:44:50 | INFO     | Machine Learning | <module>:41 | Completed training and test predictions for both regression algorithms.
+2026-12-06 19:45:11 | INFO     | Machine Learning | <module>:19 | Training baseline regression model: LinearRegression.
+2026-12-06 19:45:11 | INFO     | Machine Learning | <module>:27 | Reusing trained HistGradientBoostingRegressor (`reg_model`) as tree ensemble regressor.
+2026-12-06 19:45:11 | INFO     | Machine Learning | <module>:41 | Completed training and test predictions for both regression algorithms.
+2026-12-06 19:45:31 | INFO     | Machine Learning | <module>:26 | Regression comparison -> Baseline MAE=825.74 (R2=0.7159) vs. Ensemble MAE=259.41 (R2=0.9474).
+2026-12-06 20:01:14 | INFO     | Machine Learning | <module>:57 | Initialized Unsupervised ML notebook; appending logs to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/MLflow logs'.
+2026-12-06 20:01:14 | INFO     | Machine Learning | load_dataset:62 | Loading dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:01:14 | WARNING  | Machine Learning | load_dataset:78 | Detected 48126 missing values across columns in 'Metro_Interstate_Traffic_Volume_ML Ready.csv' (e.g., blank holiday labels).
+2026-12-06 20:01:14 | INFO     | Machine Learning | load_dataset:84 | Loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' successfully (48187 rows, 33 columns).
+2026-12-06 20:01:58 | INFO     | Machine Learning | <module>:64 | Evaluated K-means cluster candidates (k=2..6): [{'k': 2, 'Inertia': 183369.4, 'Silhouette_Score': 0.3196}, {'k': 3, 'Inertia': 149470.8, 'Silhouette_Score': 0.3554}, {'k': 4, 'Inertia': 120024.4, 'Silhouette_Score': 0.3544}, {'k': 5, 'Inertia': 100200.0, 'Silhouette_Score': 0.336}, {'k': 6, 'Inertia': 85266.2, 'Silhouette_Score': 0.3744}]
+2026-12-06 20:02:21 | INFO     | Machine Learning | <module>:34 | Fitted K-means (k=4) -> cluster row counts: {2: 25379, 1: 12881, 0: 9586, 3: 341}
+2026-12-06 20:02:42 | INFO     | Machine Learning | <module>:93 | Mined 90 congestion rules -> Highest Lift=3.4943 (DayType=Weekday + Time=Morning_Rush + Weather=Rain -> Congestion=High, Confidence=87.29%).
+2026-12-06 20:03:06 | INFO     | Machine Learning | <module>:14 | Completed Unsupervised ML analysis (K-means clustering + Association Rule Mining).
+2026-12-06 20:14:24 | INFO     | Machine Learning | <module>:57 | Initialized Deep Learning & Explainability notebook; log target: '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/MLflow logs'.
+2026-12-06 20:14:24 | INFO     | Machine Learning | load_demand_dataset:62 | Loading demand prediction dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:14:24 | WARNING  | Machine Learning | load_demand_dataset:78 | Detected 48126 missing cells across 'Metro_Interstate_Traffic_Volume_ML Ready.csv' (e.g., blank holiday entries).
+2026-12-06 20:14:24 | INFO     | Machine Learning | load_demand_dataset:84 | Loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 20:15:41 | INFO     | Machine Learning | <module>:59 | Demand split complete (18 features) -> Train: 33730 | Val: 4819 | Test: 9638 rows.
+2026-12-06 20:16:11 | INFO     | Machine Learning | <module>:35 | Training Neural Network (MLPRegressor 128->64->32) for traffic demand prediction.
+2026-12-06 20:16:15 | INFO     | Machine Learning | <module>:46 | Neural Network evaluation -> Val MAE: 298.71 | Test MAE: 284.21 | Test RMSE: 467.00 | Test R2: 0.9454
+2026-12-06 20:16:39 | WARNING  | Machine Learning | <module>:38 | Package 'shap' is not installed in current kernel; computing permutation importance fallback.
+2026-12-06 20:16:40 | INFO     | Machine Learning | <module>:54 | Permutation importance fallback complete -> Top 5 drivers: ['Hour_Cos', 'Hour_Sin', 'Hour', 'Is_Weekend', 'DayOfWeek_Cos']
+2026-12-06 20:18:03 | INFO     | Machine Learning | <module>:38 | Rendered Neural Network demand prediction and feature attribution visualisations.
+2026-12-06 20:21:03 | INFO     | Machine Learning | <module>:71 | Verified 6 feature definitions against dataset (max formula discrepancy: 5.00e-07).
+2026-12-06 20:22:04 | INFO     | Machine Learning | <module>:68 | Verified 6 feature definitions against dataset (max formula discrepancy: 5.00e-07).
+2026-12-06 20:31:17 | INFO     | Machine Learning | <module>:56 | Initialized Advanced AI (Ensemble Stacking + MLflow) notebook.
+2026-12-06 20:31:17 | INFO     | Machine Learning | load_traffic_data:61 | Loading traffic dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:31:17 | WARNING  | Machine Learning | load_traffic_data:77 | Detected 48126 missing cells across 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:31:17 | INFO     | Machine Learning | load_traffic_data:79 | Loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' (48187 rows, 33 columns).
+2026-12-06 20:32:02 | INFO     | Machine Learning | <module>:52 | Prepared 18 features -> Train rows: 38549 | Test rows: 9638.
+2026-12-06 20:32:26 | INFO     | Machine Learning | <module>:45 | Training StackingRegressor (Ridge + RandomForest + HistGradientBoosting -> Ridge meta).
+2026-12-06 20:32:33 | INFO     | Machine Learning | <module>:53 | Stacking Ensemble test evaluation -> MAE: 244.07 | RMSE: 416.91 | R2: 0.9565
+2026-12-06 20:33:01 | INFO     | Machine Learning | <module>:24 | Tracking Advanced AI run in MLflow SQLite store 'sqlite:////Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/mlflow.db' (experiment='Metro_Interstate_Traffic_Advanced_AI').
+2026-12-06 20:33:01 | INFO     | Machine Learning | <module>:64 | Logged MLflow stacking run 'traffic_demand_stacking_ensemble' (run_id=404ad58c41f749829c8b0986a1ff5114) -> MAE=244.07, RMSE=416.91, R2=0.9565 | Meta weights={'ridge': -0.0133, 'rf': 0.1505, 'hgb': 0.8632}
+2026-12-06 20:35:50 | INFO     | Machine Learning | <module>:64 | Plotted stacking ensemble fit and residuals -> residual mean: 5.89 | residual std: 416.87 | min: -5203.77 | max: 2635.57
+2026-12-06 20:41:21 | INFO     | Machine Learning | <module>:57 | Initialized Travel-Timing Recommendation System notebook.
+2026-12-06 20:41:21 | INFO     | Machine Learning | load_traffic_data:62 | Loading traffic dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:41:21 | WARNING  | Machine Learning | load_traffic_data:78 | Found 48126 missing cells across 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:41:21 | INFO     | Machine Learning | load_traffic_data:80 | Loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' (48187 rows, 33 columns).
+2026-12-06 20:41:36 | INFO     | Machine Learning | <module>:56 | Computed hourly profiles (48 rows) and day-type x weather summaries (10 rows).
+2026-12-06 20:42:19 | INFO     | Machine Learning | recommend_travel_window:86 | Generated recommendation -> day=Weekday, weather=any weather condition, window=8:00 PM-9:00 PM, mean_vol=2842.4
+2026-12-06 20:42:19 | INFO     | Machine Learning | recommend_travel_window:86 | Generated recommendation -> day=Weekday, weather=rain weather, window=8:00 PM-9:00 PM, mean_vol=2765.3
+2026-12-06 20:42:19 | INFO     | Machine Learning | recommend_travel_window:86 | Generated recommendation -> day=Weekend, weather=any weather condition, window=8:00 AM-9:00 AM, mean_vol=2338.6
+2026-12-06 20:42:19 | INFO     | Machine Learning | recommend_travel_window:86 | Generated recommendation -> day=Weekday, weather=severe storm snow weather, window=2:00 AM-3:00 AM, mean_vol=306.8
+2026-12-06 20:42:19 | INFO     | Machine Learning | <module>:29 | Generated 4 plain-language travel timing recommendations.
+2026-12-06 20:42:33 | INFO     | Machine Learning | recommend_travel_window:86 | Generated recommendation -> day=Weekday, weather=clear weather, window=8:00 PM-9:00 PM, mean_vol=2925.3
+2026-12-06 20:42:33 | INFO     | Machine Learning | <module>:13 | Displayed end-user travel recommendation for window '8:00 PM - 9:00 PM'.
+2026-12-06 20:49:32 | INFO     | Machine Learning | <module>:57 | Started MLOps and Deployment Simulation notebook (Journeys 6.1 - 6.5).
+2026-12-06 20:49:32 | INFO     | Machine Learning | load_ml_dataset:62 | Loading dataset from '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:49:32 | WARNING  | Machine Learning | load_ml_dataset:78 | Detected 48126 missing cells across 'Metro_Interstate_Traffic_Volume_ML Ready.csv'.
+2026-12-06 20:49:32 | INFO     | Machine Learning | load_ml_dataset:80 | Loaded 'Metro_Interstate_Traffic_Volume_ML Ready.csv' (48187 rows, 33 columns).
+2026-12-06 20:49:57 | INFO     | Machine Learning | <module>:110 | Training model version v1.0 ('traffic_demand_ridge_baseline', stage='Archived / Baseline').
+2026-12-06 20:49:57 | INFO     | Machine Learning | <module>:110 | Training model version v2.0 ('traffic_demand_hgb_regressor', stage='Staging').
+2026-12-06 20:49:58 | INFO     | Machine Learning | <module>:110 | Training model version v3.0 ('traffic_demand_stacking_ensemble', stage='Production Candidate').
+2026-12-06 20:50:05 | INFO     | Machine Learning | <module>:137 | Journey 6.1 complete -> Best version by MAE: v3.0.
+2026-12-06 20:50:21 | INFO     | Machine Learning | <module>:28 | Journey 6.2 MLflow experiment active -> Name: 'Metro_Interstate_Traffic_MLOps_Simulation' | ID: '2' | URI: 'sqlite:////Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 3/mlflow.db'.
+2026-12-06 20:50:22 | INFO     | Machine Learning | <module>:106 | Logged version v1.0 to MLflow (run_id=5f6808614397478bbd39a2e2e811ac6f) -> MAE=813.81, R2=0.7257.
+2026-12-06 20:50:22 | INFO     | Machine Learning | <module>:106 | Logged version v2.0 to MLflow (run_id=d660d6b8a59342b38c342089d47beb7b) -> MAE=247.72, R2=0.9563.
+2026-12-06 20:50:22 | INFO     | Machine Learning | <module>:106 | Logged version v3.0 to MLflow (run_id=27b6684e65f14ec59bdb1ac4e51341f5) -> MAE=244.07, R2=0.9565.
+2026-12-06 20:50:55 | INFO     | Machine Learning | predict_endpoint:67 | Served /predict request #1 (1 instance(s)) using model_version=v3.0.
+2026-12-06 20:51:22 | INFO     | Machine Learning | <module>:62 | Journey 6.4 monitoring -> Baseline MAE: 244.07 | Drifted MAE: 1333.20 (5.46x) | Max Drifted PSI: 3.0976.
+2026-12-06 20:51:43 | INFO     | Machine Learning | evaluate_batch_health:32 | Journey 6.5 PASS on 'Normal Test Batch': MAE=244.07 (1.00x), Max PSI=0.0009.
+2026-12-06 20:51:43 | WARNING  | Machine Learning | evaluate_batch_health:28 | Journey 6.5 ALERT on 'Drifted Weather/Hour Batch': MAE ratio 5.46x > 1.25x; Max PSI 3.0976 >= 0.20.
