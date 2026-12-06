@@ -46,3 +46,41 @@ FileNotFoundError: [Errno 2] No such file or directory: '/Users/peytonlow/Docume
 2026-12-06 17:11:17 | INFO     | ml_feature_engineering | add_scaled_features_and_target:73 | Created 'Congestion_Level' and 'Congestion_Target' using quartile cutoffs (Low <= 1192.5, Moderate <= 4933.0, High > 4933.0).
 2026-12-06 17:11:17 | INFO     | ml_feature_engineering | <module>:86 | Shape AFTER feature engineering: 48187 rows and 33 columns.
 2026-12-06 17:18:53 | INFO     | ml_feature_engineering | <module>:26 | Successfully saved ML-ready dataset to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 17:42:49 | DEBUG    | traffic_visualisations | <module>:48 | Logger initialized in all-levels mode writing to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/logs/pipeline.log'.
+2026-12-06 17:42:49 | INFO     | traffic_visualisations | <module>:54 | Loaded ML-ready dataset 'Metro_Interstate_Traffic_Volume_ML Ready.csv' with 48187 rows and 33 columns.
+2026-12-06 17:44:08 | DEBUG    | traffic_visualisations | <module>:20 | Computed hourly weekday/weekend summary across 48 hour-group combinations.
+2026-12-06 17:44:08 | INFO     | traffic_visualisations | <module>:60 | Saved Figure 1 (Weekday vs. Weekend Traffic) to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/figures/01_weekday_vs_weekend_hourly_traffic.png'.
+2026-12-06 17:44:40 | DEBUG    | traffic_visualisations | <module>:14 | Top 8 weather_main categories selected for plotting: ['Clouds', 'Clear', 'Mist', 'Rain', 'Snow', 'Drizzle', 'Haze', 'Thunderstorm']
+2026-12-06 17:44:40 | DEBUG    | traffic_visualisations | <module>:22 | Weather summary table:
+weather_main  mean_volume  median_volume  records
+        Mist  2933.343923         2800.0     5949
+Thunderstorm  2999.431752         2969.0     1033
+        Snow  3016.321391         3080.0     2875
+       Clear  3055.614465         3044.0    13384
+     Drizzle  3292.189560         3475.0     1820
+        Rain  3317.905501         3497.5     5672
+        Haze  3502.101471         3987.0     1360
+      Clouds  3617.989115         4071.0    15158
+2026-12-06 17:44:40 | INFO     | traffic_visualisations | <module>:53 | Saved Figure 2 (Traffic by Weather Condition) to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/figures/02_traffic_by_weather_condition.png'.
+2026-12-06 17:44:59 | DEBUG    | traffic_visualisations | <module>:17 | Temperature bin edges (4°C width): min=-32.0, max=40.0, num_bins=18
+2026-12-06 17:44:59 | DEBUG    | traffic_visualisations | <module>:31 | Binned temperature vs. traffic stats:
+        temp_bin  n_obs  mean_traffic
+(-32.001, -28.0]      7    743.857143
+  (-28.0, -24.0]    235   2225.731915
+  (-24.0, -20.0]    605   2616.672727
+  (-20.0, -16.0]   1129   2994.537644
+  (-16.0, -12.0]   1612   2899.578164
+   (-12.0, -8.0]   1926   2970.830218
+    (-8.0, -4.0]   2995   3053.323205
+     (-4.0, 0.0]   4861   2995.691216
+      (0.0, 4.0]   6037   3272.924963
+      (4.0, 8.0]   3573   3250.541002
+     (8.0, 12.0]   3717   3252.735808
+    (12.0, 16.0]   5022   3143.383911
+    (16.0, 20.0]   6508   3105.076675
+    (20.0, 24.0]   5620   3435.483096
+    (24.0, 28.0]   3204   4179.327403
+    (28.0, 32.0]   1024   4649.226562
+    (32.0, 36.0]    110   5006.227273
+    (36.0, 40.0]      2   4856.000000
+2026-12-06 17:44:59 | INFO     | traffic_visualisations | <module>:66 | Saved Figure 3 (Temperature vs. Traffic) to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/figures/03_temperature_celsius_vs_traffic.png'.
