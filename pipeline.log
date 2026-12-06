@@ -1,0 +1,20 @@
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | run_pipeline:125 | === Task 1: Data Pipeline Construction Started ===
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | load_raw_csv:60 | Starting CSV load from path: /Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Metro_Interstate_Traffic_Volume.csv
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | load_raw_csv:87 | Successfully loaded CSV 'Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | validate_schema:105 | Validating dataset schema against 9 expected columns.
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | validate_schema:118 | Schema validation passed. All expected columns are present.
+2026-12-06 15:24:06 | INFO     | traffic_pipeline | run_pipeline:128 | === Task 1: Data Pipeline Construction Completed Successfully ===
+2026-12-06 15:38:05 | INFO     | traffic_pipeline_nb | load_and_log_data:46 | Successfully loaded 'Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-12-06 15:38:05 | WARNING  | traffic_pipeline_nb | log_data_changes:77 | Rows dropped: 17 affected rows | Reason: Removed duplicate records from raw dataset
+2026-12-06 15:38:05 | WARNING  | traffic_pipeline_nb | log_data_changes:77 | Rows imputed: 10 affected rows | Reason: Imputed non-positive Kelvin temperature readings with median valid temperature
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | <module>:239 | Loaded raw CSV 'Metro_Interstate_Traffic_Volume.csv' with 48204 rows and 9 columns.
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | clean_and_transform_traffic_data:40 | Starting cleaning & transformation on dataset with 48204 rows and 9 columns.
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | clean_and_transform_traffic_data:66 | Validated 'date_time' column across 48204 rows.
+2026-12-06 16:26:46 | WARNING  | traffic_pipeline | log_row_warning:16 | Rows dropped | Affected rows: 17 | Reason: Removed exact duplicate rows
+2026-12-06 16:26:46 | WARNING  | traffic_pipeline | log_row_warning:16 | Rows modified | Affected rows: 48187 | Reason: Standardised whitespace, casing, and labels in categorical columns
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | clean_and_transform_traffic_data:118 | Added 'Month' column (values 1 to 12) extracted from 'date_time'.
+2026-12-06 16:26:46 | WARNING  | traffic_pipeline | log_row_warning:16 | Rows imputed | Affected rows: 10 | Reason: Imputed non-positive/0K or missing Kelvin temperature using monthly median
+2026-12-06 16:26:46 | WARNING  | traffic_pipeline | log_row_warning:16 | Rows imputed | Affected rows: 1 | Reason: Imputed implausible rainfall (>9000 mm, <0 mm, or missing) using monthly median
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | clean_and_transform_traffic_data:191 | Added 'Temp_Celsius' column (rounded to 2 decimal places) from 'temp'.
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | clean_and_transform_traffic_data:193 | Finished data cleaning & transformation. Final shape: 48187 rows x 11 columns.
+2026-12-06 16:26:46 | INFO     | traffic_pipeline | <module>:254 | Successfully saved cleaned dataset to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Metro_Interstate_Traffic_Volume_Cleaned.csv' (48187 rows, 11 columns).
