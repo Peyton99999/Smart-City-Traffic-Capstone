@@ -84,3 +84,14 @@ Thunderstorm  2999.431752         2969.0     1033
     (32.0, 36.0]    110   5006.227273
     (36.0, 40.0]      2   4856.000000
 2026-12-06 17:44:59 | INFO     | traffic_visualisations | <module>:66 | Saved Figure 3 (Temperature vs. Traffic) to '/Users/peytonlow/Documents/Study/Week 33 Final Capstone Project/Part 2/figures/03_temperature_celsius_vs_traffic.png'.
+2026-12-06 18:12:01 | INFO     | mini_traffic_analytics_cli | <module>:151 | Loaded ML-ready dataset 'Metro_Interstate_Traffic_Volume_ML Ready.csv' for CLI analytics (48187 rows, 33 columns).
+2026-12-06 18:13:23 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'datetime' | Arguments: {'target_dt': '2012-10-02 09:00:00', 'tolerance_hours': 0}
+2026-12-06 18:13:23 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'peak' | Arguments: {'group_by': 'hour', 'day_type': 'weekday', 'top_n': 5}
+2026-12-06 18:13:23 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'recommend' | Arguments: {'day_type': 'weekday', 'max_precip': 0.0, 'top_n': 5}
+2026-12-06 18:13:23 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'datetime' | Arguments: {'target_dt': 'not-a-real-date', 'tolerance_hours': 0}
+2026-12-06 18:13:23 | ERROR    | mini_traffic_analytics_cli | run_traffic_cli:193 | Invalid input or command error: Malformed date/time 'not-a-real-date'. Use a valid format like '2016-05-10 08:00:00' or '2016-05-10'.
+2026-12-06 18:16:25 | INFO     | mini_traffic_analytics_cli | start_interactive_traffic_cli:30 | Interactive CLI session started.
+2026-12-06 18:19:22 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'recommend' | Arguments: {'day_type': 'all', 'max_precip': None, 'top_n': 5}
+2026-12-06 18:19:58 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'peak' | Arguments: {'group_by': 'hour', 'day_type': 'all', 'top_n': 5}
+2026-12-06 18:20:15 | INFO     | mini_traffic_analytics_cli | run_traffic_cli:180 | Command invoked: 'datetime' | Arguments: {'target_dt': '2012-10-02 09:00:00', 'tolerance_hours': 0}
+2026-12-06 18:22:07 | INFO     | mini_traffic_analytics_cli | start_interactive_traffic_cli:47 | Interactive CLI session exited by user command 'exit'.
